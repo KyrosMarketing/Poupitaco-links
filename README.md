@@ -33,7 +33,7 @@ Documentação oficial: https://developers.cloudflare.com/pages/get-started/git-
 ## Editar
 
 - Os botões ficam em `public/index.html`. Duplique um bloco `link-card` e altere os textos, o URL e o ícone. Não exiba canais que ainda não estão ativos.
-- A identidade visual fica em `public/assets/style.css`.
+- A identidade visual fica em `public/assets/style-v2.css`.
 - As imagens oficiais estão em `public/assets/`, em WebP com resolução responsiva. O logotipo marfim é a variante oficial da marca; o mascote permanece o mesmo.
 - Fontes locais Nunito e DM Sans (SIL OFL), incluindo as licenças em `public/assets/fonts/`. Nenhum serviço de fontes externo.
 - Cada commit na branch de produção dispara uma publicação pelo Cloudflare, desde que a integração Git esteja ativa.
