@@ -2,7 +2,18 @@
 
 Página estática para a bio: https://links.poupitaco.com.br/
 
-## Publicar no Cloudflare Pages
+## Publicar no Cloudflare Workers
+
+1. Acesse **Workers & Pages → Create application → From Git repository → Connect GitHub**.
+2. Selecione o repositório `KyrosMarketing/Poupitaco-links`.
+3. Nome do projeto: `poupitaco-links`; comando de build: vazio; comando de deploy: `npx wrangler deploy`.
+4. A configuração `wrangler.jsonc` serve os arquivos estáticos de `public/` diretamente, sem código de servidor.
+5. Confira o endereço `*.workers.dev` após a publicação.
+6. Em **Settings → Domains & Routes → Add → Custom Domain**, informe `links.poupitaco.com.br` e confirme quando o domínio estiver ativo.
+
+Documentação: https://developers.cloudflare.com/workers/static-assets/get-started/ e https://developers.cloudflare.com/workers/configuration/routing/custom-domains/
+
+## Alternativa: Cloudflare Pages
 
 1. Acesse **Workers & Pages** no Cloudflare e crie um novo projeto **Pages** conectado ao GitHub.
 2. Escolha este repositório e autorize o acesso apenas a ele.
